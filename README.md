@@ -23,7 +23,7 @@ OpenBCI Hardware → BrainFlow (Python) → Band Power Extraction
 
 ### 1. Clone & install
 ```bash
-git clone https://github.com/belleaitest-png/Vibe_Focus.git
+git clone https://github.com/annabellebody/Vibe_Focus.git
 cd Vibe_Focus/backend
 python -m venv venv
 venv\Scripts\activate        # Windows
